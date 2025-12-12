@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+/* h1{
+    font-family: Arial;
+    font-weight: 550;
+} */
+.text-center-container {
+    font-family: Arial;
+    font-weight: 450;
+    font-size: 20px;
+    text-align: center; /* Centers text horizontally */
+    padding: 20px;
+    border: 1px solid #ccc;
+    background-color: rgb(176, 180, 180);
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+  
+}
+.name{
+    font-size: 50px;
+    font-weight: 550;
+    text-align: center;
+
+    
+}
+
+.pageborder{
+    padding: 20px;
+    border: 1px solid #ccc;
+    background-color:gainsboro;
+    margin-top: 180px; 
+}
+div{
+    font-family: Arial;
+    font-color: green;
+}
+h2{
+    
+    font-family: Arial;
+}
+p{
+    font-family: Arial;
+}
+h3{
+    font-family: Arial;
+}
+p{ 
+    font-family: Arial;
+}
+ul{
+    font-family: Arial;
+}
+h4{
+    font-family: Arial;
+}
+p{
+    font-family: Arial;
+}
